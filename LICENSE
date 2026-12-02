@@ -1,0 +1,32 @@
+RealStatus Plugin - Proprietary License
+
+Copyright (c) 2026 iarts P.C. All rights reserved.
+
+This repository contains the RealStatus plugin for Claude (the "Plugin"):
+a manifest, configuration, instructions and image assets that connect Claude
+to the RealStatus service operated by iarts P.C. ("Licensor").
+
+1. Grant. Licensor grants you a limited, non-exclusive, non-transferable,
+   revocable right to install and use the Plugin, unmodified, with Claude
+   and solely to access the RealStatus service under a valid RealStatus
+   account.
+
+2. Restrictions. Without Licensor's prior written permission you may not
+   copy, modify, adapt, translate, redistribute, sublicense, sell, rent or
+   publish the Plugin or any part of it, create derivative works from it,
+   or use the RealStatus name, logo or other branding.
+
+3. No open-source license. The Plugin is made visible in a public
+   repository only so that it can be listed in Anthropic's directory.
+   Visibility does not grant any right other than the one in section 1.
+
+4. Ownership. The Plugin, the RealStatus service, and the RealStatus name
+   and logo are and remain the property of Licensor. All rights not
+   expressly granted are reserved.
+
+5. Disclaimer. The Plugin is provided "as is", without warranty of any
+   kind. Use of the RealStatus service is governed by the terms at
+   https://realstatus.gr/terms and the privacy policy at
+   https://realstatus.gr/privacy-policy.
+
+Contact: https://realstatus.gr/
