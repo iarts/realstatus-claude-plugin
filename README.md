@@ -30,7 +30,7 @@
 ## Υποστήριξη και νομικά
 
 - Ιστότοπος: https://realstatus.gr/
-- Υποστήριξη: https://realstatus.gr/#form
+- Υποστήριξη: support@realstatus.gr
 - Πολιτική απορρήτου: https://realstatus.gr/privacy-policy
 - Όροι χρήσης: https://realstatus.gr/terms
 - Άδεια: ιδιόκτητη, βλ. [LICENSE](LICENSE).
@@ -60,7 +60,7 @@ A RealStatus account (https://realstatus.gr/).
 ### Support and legal
 
 - Website: https://realstatus.gr/
-- Support: https://realstatus.gr/#form
+- Support: support@realstatus.gr
 - Privacy policy: https://realstatus.gr/privacy-policy
 - Terms: https://realstatus.gr/terms
 - License: proprietary, see [LICENSE](LICENSE).
