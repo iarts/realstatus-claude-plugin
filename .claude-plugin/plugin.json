@@ -8,5 +8,7 @@
     "url": "https://realstatus.gr/"
   },
   "homepage": "https://realstatus.gr/",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://realstatus.gr/privacy-policy",
   "keywords": ["realstatus", "crm", "real-estate", "mcp"]
 }
